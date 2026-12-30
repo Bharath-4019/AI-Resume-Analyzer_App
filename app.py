@@ -19,7 +19,7 @@ from modules.pdf_report import generate_report
 # =========================================================
 
 st.set_page_config(
-    page_title="ResuMetric | AI Resume Analyzer",
+    page_title="ResumeIQ | AI Resume Analyzer",
     page_icon="🧠",
     layout="wide",
     initial_sidebar_state="expanded"
@@ -999,7 +999,7 @@ def render_complete_results():
 
 with st.sidebar:
 
-    st.markdown("# 🧠 ResuMetric")
+    st.markdown("# 🧠 ResumeIQ")
 
     st.caption(
         "AI Resume Intelligence Platform"
@@ -1067,7 +1067,7 @@ with st.sidebar:
             text-align:center;
         ">
             <p style="color:#FFFFFF;font-weight:600;margin:0;">
-                ResuMetric
+                ResumeIQ
             </p>
             <p style="color:#9CA3AF;font-size:12px;margin:5px 0 0;">
                 AI Resume Analyzer
@@ -1084,7 +1084,7 @@ with st.sidebar:
 
 if st.session_state.page == "Dashboard":
 
-    st.title("Welcome to ResuMetric 👋")
+    st.title("Welcome to ResumeIQ 👋")
 
     st.write(
         "Your intelligent AI-powered resume analysis workspace."
@@ -1511,7 +1511,7 @@ elif st.session_state.page == "Settings":
 
     st.subheader("Application Information")
 
-    st.write("**Application:** ResuMetric")
+    st.write("**Application:** ResumeIQ")
 
     st.write("**Version:** 2.0")
 
@@ -1565,7 +1565,7 @@ st.markdown(
         font-size:13px;
         padding:10px;
     ">
-        <b>ResuMetric</b> | AI-Powered Resume Intelligence Platform
+        <b>ResumeIQ</b> | AI-Powered Resume Intelligence Platform
         <br>
         Built with Python, Streamlit and Generative AI
     </div>
